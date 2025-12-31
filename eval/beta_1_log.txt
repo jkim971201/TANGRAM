@@ -1,0 +1,246 @@
+[INFO ] Parsing input file... done (3.06 seconds)
+[INFO ] Checking pin order... done (0.02 seconds)
+[INFO ] Parsing output file... done (0.41 seconds)
+[INFO ] Initializing grader... done (1.69 seconds)
+[INFO ] Checking bus bus0
+[INFO ]   Checking connectivity... done (0.00 seconds)
+[INFO ]   Checking tracks... done (0.03 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 1.77 = 8.84
+[INFO ] Checking bus bus1
+[INFO ]   Checking connectivity... done (0.05 seconds)
+[INFO ]   Checking tracks... done (0.43 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 1.67 = 8.34
+[INFO ] Checking bus bus2
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.41 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.03 = 15.14
+[INFO ] Checking bus bus3
+[INFO ]   Checking connectivity... done (0.05 seconds)
+[INFO ]   Checking tracks... done (0.42 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.03 = 15.13
+[INFO ] Checking bus bus4
+[INFO ]   Checking connectivity... done (0.05 seconds)
+[INFO ]   Checking tracks... done (0.36 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.09 = 15.45
+[INFO ] Checking bus bus5
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.38 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.02 = 15.11
+[INFO ] Checking bus bus6
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.07 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.50 = 12.52
+[INFO ] Checking bus bus7
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.07 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.51 = 12.54
+[INFO ] Checking bus bus8
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.26 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.65 = 13.24
+[INFO ] Checking bus bus9
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.27 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.56 = 12.78
+[INFO ] Checking bus bus10
+[INFO ]   Checking connectivity... done (0.05 seconds)
+[INFO ]   Checking tracks... done (0.36 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.55 = 12.77
+[INFO ] Checking bus bus11
+[INFO ]   Checking connectivity... done (0.05 seconds)
+[INFO ]   Checking tracks... done (0.39 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.62 = 13.12
+[INFO ] Checking bus bus12
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.19 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.54 = 12.71
+[INFO ] Checking bus bus13
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.18 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.60 = 13.01
+[INFO ] Checking bus bus14
+[INFO ]   Checking connectivity... done (0.03 seconds)
+[INFO ]   Checking tracks... done (0.27 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.73 = 13.63
+[INFO ] Checking bus bus15
+[INFO ]   Checking connectivity... done (0.03 seconds)
+[INFO ]   Checking tracks... done (0.25 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 0.99 = 4.97
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.74 = 13.68
+[INFO ] Checking bus bus16
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.06 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.23 = 16.14
+[INFO ] Checking bus bus17
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.06 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.22 = 16.12
+[INFO ] Checking bus bus18
+[INFO ]   Checking connectivity... done (0.00 seconds)
+[INFO ]   Checking tracks... done (0.05 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.29 = 16.44
+[INFO ] Checking bus bus19
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.06 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.24 = 16.21
+[INFO ] Checking bus bus20
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.15 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.71 = 13.56
+[INFO ] Checking bus bus21
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.13 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.76 = 13.79
+[INFO ] Checking bus bus22
+[INFO ]   Checking connectivity... done (0.01 seconds)
+[INFO ]   Checking tracks... done (0.13 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.76 = 13.79
+[INFO ] Checking bus bus23
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.15 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.72 = 13.58
+[INFO ] Checking bus bus24
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.18 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.46 = 17.29
+[INFO ] Checking bus bus25
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.17 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.44 = 17.22
+[INFO ] Checking bus bus26
+[INFO ]   Checking connectivity... done (0.03 seconds)
+[INFO ]   Checking tracks... done (0.29 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.93 = 14.65
+[INFO ] Checking bus bus27
+[INFO ]   Checking connectivity... done (0.03 seconds)
+[INFO ]   Checking tracks... done (0.27 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.93 = 14.65
+[INFO ] Checking bus bus28
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.18 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.25 = 16.27
+[INFO ] Checking bus bus29
+[INFO ]   Checking connectivity... done (0.02 seconds)
+[INFO ]   Checking tracks... done (0.19 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 3.17 = 15.87
+[INFO ] Checking bus bus30
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.32 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.74 = 13.68
+[INFO ] Checking bus bus31
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.32 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.80 = 13.99
+[INFO ] Checking bus bus32
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.32 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.73 = 13.67
+[INFO ] Checking bus bus33
+[INFO ]   Checking connectivity... done (0.04 seconds)
+[INFO ]   Checking tracks... done (0.33 seconds)
+[INFO ]   Checking topology... done (0.00 seconds)
+[INFO ]   Cost Cw = 5 * 1.00 = 4.98
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.82 = 14.10
+[INFO ] Cost CR = 682.20
+[INFO ] Penalty Ps = 8 * 0.00 = 0.00
+[INFO ] Penalty Pf = 2000 * 0.00 = 0.00
+[INFO ] Total cost C = CR + Ps + Pf = 682.20

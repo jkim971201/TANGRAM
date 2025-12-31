@@ -1,0 +1,122 @@
+[INFO ] Parsing input file... done (3.69 seconds)
+[INFO ] Checking pin order... done (0.02 seconds)
+[INFO ] Parsing output file... done (0.55 seconds)
+[INFO ] Initializing grader... done (4.75 seconds)
+[INFO ] Checking bus bus0
+[INFO ]   Checking connectivity... done (1.60 seconds)
+[INFO ]   Checking tracks... done (6.48 seconds)
+[INFO ]   Checking topology... done (0.01 seconds)
+[INFO ]   Cost Cw = 8 * 1.00 = 7.99
+[INFO ]   Cost Cs = 1 * 1.00 = 1.00
+[INFO ]   Cost Cc = 5 * 2.95 = 14.76
+[INFO ] Checking bus bus1
+[INFO ]   Checking connectivity... done (0.93 seconds)
+[INFO ]   Checking tracks... done (3.29 seconds)
+[INFO ]   Checking topology... done (0.01 seconds)
+[INFO ]   Cost Cw = 8 * 1.00 = 7.99
+[INFO ]   Cost Cs = 1 * 1.33 = 1.33
+[INFO ]   Cost Cc = 5 * 2.19 = 10.97
+[INFO ] Checking bus bus2
+[INFO ]   Checking connectivity... done (2.10 seconds)
+[INFO ]   Checking tracks... done (8.33 seconds)
+[INFO ]   Checking topology... done (0.01 seconds)
+[INFO ]   Cost Cw = 8 * 1.00 = 7.99
+[INFO ]   Cost Cs = 1 * 0.67 = 0.67
+[INFO ]   Cost Cc = 5 * 1.49 = 7.47
+[INFO ] Checking bus bus3
+[INFO ]   Checking connectivity... done (0.75 seconds)
+[INFO ]   Checking tracks... done (3.11 seconds)
+[INFO ]   Checking topology... done (0.01 seconds)
+[INFO ]   Cost Cw = 8 * 1.00 = 8.00
+[INFO ]   Cost Cs = 1 * 0.67 = 0.67
+[INFO ]   Cost Cc = 5 * 1.79 = 8.95
+[INFO ] Checking bus bus4
+[INFO ]   Checking connectivity... done (1.74 seconds)
+[INFO ]   Checking tracks... done (5.23 seconds)
+[INFO ]   Checking topology... done (0.01 seconds)
+[INFO ]   Cost Cw = 8 * 1.00 = 7.99
+[INFO ]   Cost Cs = 1 * 0.67 = 0.67
+[INFO ]   Cost Cc = 5 * 1.56 = 7.82
+[INFO ] Checking bus bus5
+[INFO ]   Checking connectivity...
+[WARN ] Net bus5_bit0 is open. Considered as route fail!
+[WARN ] Bus bus5 route fail due to connectivity. Penalty cost 2000
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit307 m7 (22021660 2741760) (22021660 2927540) vertical and WIRE bus5_bit229 m7 (22021660 2742039) (22021660 3153840) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit307 m7 (22021660 2741760) (22021660 2927540) vertical and VIA bus5_bit229 m7 (22021660 2742039) (22021660 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit308 m7 (22023900 2741760) (22023900 2925360) vertical and WIRE bus5_bit230 m7 (22023900 2742039) (22023900 3151660) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit308 m7 (22023900 2741760) (22023900 2925360) vertical and VIA bus5_bit230 m7 (22023900 2742039) (22023900 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit309 m7 (22026140 2741760) (22026140 2923180) vertical and WIRE bus5_bit231 m7 (22026140 2742039) (22026140 3147860) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit309 m7 (22026140 2741760) (22026140 2923180) vertical and VIA bus5_bit231 m7 (22026140 2742039) (22026140 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit320 m7 (22054060 2741760) (22054060 2892720) vertical and WIRE bus5_bit239 m7 (22054060 2742039) (22054060 3127180) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit320 m7 (22054060 2741760) (22054060 2892720) vertical and VIA bus5_bit239 m7 (22054060 2742039) (22054060 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit321 m7 (22056300 2741760) (22056300 2890540) vertical and WIRE bus5_bit240 m7 (22056300 2742039) (22056300 3123380) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit321 m7 (22056300 2741760) (22056300 2890540) vertical and VIA bus5_bit240 m7 (22056300 2742039) (22056300 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit322 m7 (22058540 2741760) (22058540 2886740) vertical and WIRE bus5_bit241 m7 (22058540 2742039) (22058540 3121200) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit322 m7 (22058540 2741760) (22058540 2886740) vertical and VIA bus5_bit241 m7 (22058540 2742039) (22058540 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit326 m7 (22264660 2741760) (22264660 2876400) vertical and WIRE bus5_bit304 m7 (22264660 2742039) (22264660 2949840) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit326 m7 (22264660 2741760) (22264660 2876400) vertical and VIA bus5_bit304 m7 (22264660 2742039) (22264660 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit328 m7 (22266900 2741760) (22266900 2870420) vertical and WIRE bus5_bit305 m7 (22266900 2742039) (22266900 2947660) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit328 m7 (22266900 2741760) (22266900 2870420) vertical and VIA bus5_bit305 m7 (22266900 2742039) (22266900 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit330 m7 (22269140 2741760) (22269140 2866060) vertical and WIRE bus5_bit306 m7 (22269140 2742039) (22269140 2943860) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit330 m7 (22269140 2741760) (22269140 2866060) vertical and VIA bus5_bit306 m7 (22269140 2742039) (22269140 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit332 m7 (22271380 2741760) (22271380 2860080) vertical and WIRE bus5_bit307 m7 (22271380 2742039) (22271380 2941680) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit332 m7 (22271380 2741760) (22271380 2860080) vertical and VIA bus5_bit307 m7 (22271380 2742039) (22271380 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit336 m7 (22277500 2741760) (22277500 2849740) vertical and WIRE bus5_bit308 m7 (22277500 2742039) (22277500 2939500) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit336 m7 (22277500 2741760) (22277500 2849740) vertical and VIA bus5_bit308 m7 (22277500 2742039) (22277500 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit339 m7 (22280860 2741760) (22280860 2841580) vertical and WIRE bus5_bit309 m7 (22280860 2742039) (22280860 2935700) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit339 m7 (22280860 2741760) (22280860 2841580) vertical and VIA bus5_bit309 m7 (22280860 2742039) (22280860 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit341 m7 (22283100 2741760) (22283100 2835600) vertical and WIRE bus5_bit310 m7 (22283100 2742039) (22283100 2933520) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit341 m7 (22283100 2741760) (22283100 2835600) vertical and VIA bus5_bit310 m7 (22283100 2742039) (22283100 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit343 m7 (22285340 2741760) (22285340 2829620) vertical and WIRE bus5_bit311 m7 (22285340 2742039) (22285340 2931340) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit343 m7 (22285340 2741760) (22285340 2829620) vertical and VIA bus5_bit311 m7 (22285340 2742039) (22285340 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit345 m7 (22287580 2741760) (22287580 2825260) vertical and WIRE bus5_bit312 m7 (22287580 2742039) (22287580 2927540) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit345 m7 (22287580 2741760) (22287580 2825260) vertical and VIA bus5_bit312 m7 (22287580 2742039) (22287580 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit349 m7 (22293700 2741760) (22293700 2813300) vertical and WIRE bus5_bit313 m7 (22293700 2742039) (22293700 2925360) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit349 m7 (22293700 2741760) (22293700 2813300) vertical and VIA bus5_bit313 m7 (22293700 2742039) (22293700 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit352 m7 (22297060 2741760) (22297060 2805140) vertical and WIRE bus5_bit314 m7 (22297060 2742039) (22297060 2923180) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit352 m7 (22297060 2741760) (22297060 2805140) vertical and VIA bus5_bit314 m7 (22297060 2742039) (22297060 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit354 m7 (22299300 2741760) (22299300 2800780) vertical and WIRE bus5_bit315 m7 (22299300 2742039) (22299300 2919380) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit354 m7 (22299300 2741760) (22299300 2800780) vertical and VIA bus5_bit315 m7 (22299300 2742039) (22299300 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit356 m7 (22301540 2741760) (22301540 2794800) vertical and WIRE bus5_bit316 m7 (22301540 2742039) (22301540 2917200) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit356 m7 (22301540 2741760) (22301540 2794800) vertical and VIA bus5_bit316 m7 (22301540 2742039) (22301540 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit358 m7 (22303780 2741760) (22303780 2788820) vertical and WIRE bus5_bit317 m7 (22303780 2742039) (22303780 2915020) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit358 m7 (22303780 2741760) (22303780 2788820) vertical and VIA bus5_bit317 m7 (22303780 2742039) (22303780 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit362 m7 (22309900 2741760) (22309900 2778480) vertical and WIRE bus5_bit318 m7 (22309900 2742039) (22309900 2911220) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit362 m7 (22309900 2741760) (22309900 2778480) vertical and VIA bus5_bit318 m7 (22309900 2742039) (22309900 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit365 m7 (22313260 2741760) (22313260 2770320) vertical and WIRE bus5_bit319 m7 (22313260 2742039) (22313260 2909040) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit365 m7 (22313260 2741760) (22313260 2770320) vertical and VIA bus5_bit319 m7 (22313260 2742039) (22313260 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit367 m7 (22315500 2741760) (22315500 2764340) vertical and WIRE bus5_bit320 m7 (22315500 2742039) (22315500 2906860) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit367 m7 (22315500 2741760) (22315500 2764340) vertical and VIA bus5_bit320 m7 (22315500 2742039) (22315500 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit369 m7 (22317740 2741760) (22317740 2759980) vertical and WIRE bus5_bit321 m7 (22317740 2742039) (22317740 2903060) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit369 m7 (22317740 2741760) (22317740 2759980) vertical and VIA bus5_bit321 m7 (22317740 2742039) (22317740 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit371 m7 (22319980 2741760) (22319980 2754000) vertical and WIRE bus5_bit322 m7 (22319980 2742039) (22319980 2900880) vertical
+[WARN ]   Spacing violation (need >=560) between WIRE bus0_bit371 m7 (22319980 2741760) (22319980 2754000) vertical and VIA bus5_bit322 m7 (22319980 2742039) (22319980 2742039)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit229 m7 (22021660 2742039) (22021660 3153840) vertical and PIN bus0_bit307 m7 (22021380 2736760) (22021940 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit230 m7 (22023900 2742039) (22023900 3151660) vertical and PIN bus0_bit308 m7 (22023620 2736760) (22024180 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit231 m7 (22026140 2742039) (22026140 3147860) vertical and PIN bus0_bit309 m7 (22025860 2736760) (22026420 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit239 m7 (22054060 2742039) (22054060 3127180) vertical and PIN bus0_bit320 m7 (22053780 2736760) (22054340 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit240 m7 (22056300 2742039) (22056300 3123380) vertical and PIN bus0_bit321 m7 (22056020 2736760) (22056580 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit241 m7 (22058540 2742039) (22058540 3121200) vertical and PIN bus0_bit322 m7 (22058260 2736760) (22058820 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit304 m7 (22264660 2742039) (22264660 2949840) vertical and PIN bus0_bit326 m7 (22264380 2736760) (22264940 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit305 m7 (22266900 2742039) (22266900 2947660) vertical and PIN bus0_bit328 m7 (22266620 2736760) (22267180 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit306 m7 (22269140 2742039) (22269140 2943860) vertical and PIN bus0_bit330 m7 (22268860 2736760) (22269420 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit307 m7 (22271380 2742039) (22271380 2941680) vertical and PIN bus0_bit332 m7 (22271100 2736760) (22271660 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit308 m7 (22277500 2742039) (22277500 2939500) vertical and PIN bus0_bit336 m7 (22277220 2736760) (22277780 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit309 m7 (22280860 2742039) (22280860 2935700) vertical and PIN bus0_bit339 m7 (22280580 2736760) (22281140 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit310 m7 (22283100 2742039) (22283100 2933520) vertical and PIN bus0_bit341 m7 (22282820 2736760) (22283380 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit311 m7 (22285340 2742039) (22285340 2931340) vertical and PIN bus0_bit343 m7 (22285060 2736760) (22285620 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit312 m7 (22287580 2742039) (22287580 2927540) vertical and PIN bus0_bit345 m7 (22287300 2736760) (22287860 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit313 m7 (22293700 2742039) (22293700 2925360) vertical and PIN bus0_bit349 m7 (22293420 2736760) (22293980 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit314 m7 (22297060 2742039) (22297060 2923180) vertical and PIN bus0_bit352 m7 (22296780 2736760) (22297340 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit315 m7 (22299300 2742039) (22299300 2919380) vertical and PIN bus0_bit354 m7 (22299020 2736760) (22299580 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit316 m7 (22301540 2742039) (22301540 2917200) vertical and PIN bus0_bit356 m7 (22301260 2736760) (22301820 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit317 m7 (22303780 2742039) (22303780 2915020) vertical and PIN bus0_bit358 m7 (22303500 2736760) (22304060 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit318 m7 (22309900 2742039) (22309900 2911220) vertical and PIN bus0_bit362 m7 (22309620 2736760) (22310180 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit319 m7 (22313260 2742039) (22313260 2909040) vertical and PIN bus0_bit365 m7 (22312980 2736760) (22313540 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit320 m7 (22315500 2742039) (22315500 2906860) vertical and PIN bus0_bit367 m7 (22315220 2736760) (22315780 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit321 m7 (22317740 2742039) (22317740 2903060) vertical and PIN bus0_bit369 m7 (22317460 2736760) (22318020 2741760)
+[WARN ]   Spacing violation (need >=560) between WIRE bus5_bit322 m7 (22319980 2742039) (22319980 2900880) vertical and PIN bus0_bit371 m7 (22319700 2736760) (22320260 2741760)
+[INFO ] Cost CR = 94.27
+[INFO ] Penalty Ps = 8 * 75.00 = 600.00
+[INFO ] Penalty Pf = 2000 * 1.00 = 2000.00
+[INFO ] Total cost C = CR + Ps + Pf = 2694.27
